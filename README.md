@@ -302,9 +302,9 @@ The project should contain at least 15 automated tests covering shell parsing, p
 
 | Member | Main responsibilities |
 |---|---|
-| Member 1 | M0 shell and process table; M1 CPU schedulers |
-| Member 2 | M2 synchronization; M3 deadlock handling; M4 memory management |
-| Member 3 | M5 Linux probe; M6 benchmarking and analysis; report and plots |
+| AbdurRahman Khan 242855 | M0 shell and process table; M1 CPU schedulers |
+| Abdul Rafey Arfan 242851| M2 synchronization; M3 deadlock handling; M4 memory management |
+| Ahmed Junaid 242843 | M5 Linux probe; M6 benchmarking and analysis; report and plots |
 
 Every team member must understand and be able to explain the full project during the viva. Commit authorship and module ownership are recorded in the contribution statement in `REPORT.pdf`.
 
