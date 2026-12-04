@@ -274,6 +274,14 @@ README.md
 REPORT.pdf
 ```
 
+## Implementation Usage Notes
+
+- Scheduling is deterministic and tick-based. `TAT = CT - arrival`, `WT = TAT - burst`, and `RT = first-run - arrival`; tie-breaking is arrival then numeric PID.
+- `sched rr` requires a positive quantum. Idle ticks are shown as `IDLE` in Gantt output.
+- `load`/`bankers` paths are resolved from the repository root. Seeded benchmark generation does not change scheduler execution timing.
+- Synchronization demos use real Python threads and real locks/semaphores. Event counts and timing are scheduling-dependent.
+- The Linux probe reports only actual host data; it does not synthesize values. On unsupported hosts, kernel-specific fields may be blank.
+
 ## Testing
 
 Run the automated test suite from the repository root:

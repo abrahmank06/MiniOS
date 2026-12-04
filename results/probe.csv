@@ -1,0 +1,7 @@
+kind,nice,child_pid,wall_ns,exit_code,voluntary_ctxt_switches,nonvoluntary_ctxt_switches,utime_ticks,stime_ticks
+cpu,0,8908,466677000,0,,,,
+cpu,5,9520,446467200,0,,,,
+cpu,10,22356,446036100,0,,,,
+io,0,12404,436003600,0,,,,
+io,5,32504,400855100,0,,,,
+io,10,22792,413326900,0,,,,
